@@ -15,3 +15,11 @@ Origin domain...作成したs3のバケットを設定
 ウェブアプリケーションファイアウォール (WAF) ...お金がかかるので、いったんオフ  
 料金クラス...北米、欧州、アジア、中東、アフリカを使用  
 
+# Addressableについて
+AddressableAssetSettingsのBuildRemoteCatalogとEnableJsonCatalogにチェックを入れる  
+AddressablesProfilesを複数作成、RemoteBuildパスとLoadパスをそれぞれ別のパス位置に変更する  
+AddressableGroupsを複数作成  
+Assets/AddressableAssetsData/AssetGroupsのGroupアセットでIncludeInBuildを切り替える(スクリプトで切り替えられるようにする)  
+Addressables.LoadContentCatalogAsyncでカタログのURLを指定する(https://xxx.cloudfront.net/xxxxx/catalog_0.1.0.json)  
+
+
